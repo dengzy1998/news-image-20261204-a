@@ -1,0 +1,11 @@
+news-image-20261204 route A — "Front-page broadsheet"
+Status: BUILT, NOT SUBMITTED (coordinator runs checks, duels, submission)
+Built: 2026-12-04 22:xx CST by route-A builder session
+Repo: (to be created, after 2026-12-04T00:00:00Z)
+entry.png: 1024x1024, sha256 05d2f2b718f8897fb3711b3fac781082a612a84267d0fee1e8f05b91f69ddfb4, 187366 bytes
+  (re-rendered deterministically: two runs, identical sha256)
+Stories: 40 items (38 news + 2 DATE CHECK exclusions), 14 regions, 6 big panels, 8 cards, 7 map pins, 6 timeline events, 14 ticker items, 6 MORE TODAY
+UoM Dec prelim sentiment: PENDING at build time (due 23:00 CST) — numbers tile + timeline both marked PENDING; evening refresh can fill it.
+QA: 3 visual passes; fixed headline clipping, body/chip overlaps, ticker truncation, timeline label collisions, footer cutoff, MORE TODAY clipping. Pins 1-7 verified against legend.
+Lessons applied from 2026-12-03 fupan: no old obituaries on panels (Kane/Buffett/Caine only in DATE CHECK box); breadth 40 items; pin numbers checked item-by-item.
+DO NOT SUBMIT from this session.

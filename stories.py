@@ -1,0 +1,261 @@
+# stories.py — ledger for news-image-20261204, route A (broadsheet).
+# Every entry is a NAMED DICT. Labels: OFFICIAL / REPORTED / CLAIM.
+# All facts verified 2026-12-04 (web search) or coordinator-verified in the brief.
+# UoM Dec prelim sentiment was NOT yet out at build time (due 23:00 CST) -> PENDING.
+
+STORIES = [
+    # --- HERO: US jobs (OFFICIAL, BLS, released 21:30 CST) ---
+    {
+        "id": 1, "slot": "hero", "region": "United States",
+        "headline": "US JOBS SHRINK: PAYROLLS -6,000",
+        "body": "Nov payrolls fell 6,000 vs +90K expected. Jobless rate 4.0% (was 4.1%). "
+                "Wages +0.2% m/m to $38.10 (+3.0% y/y). Oct revised to +144K, Sep to +3K; "
+                "combined revisions -78K. Participation 61.8%; 6.9M unemployed. "
+                "Leisure & hospitality -31,000. Last jobs report before the Dec 8-9 FOMC.",
+        "label": "OFFICIAL", "source": "BLS, 4 Dec 2026",
+        "why": "A negative print a week before the Fed decides on rates.",
+    },
+    # --- BIG PANELS (6 illustrated) ---
+    {
+        "id": 2, "slot": "panel", "panel": 1, "region": "Markets / Crypto",
+        "headline": "BITCOIN SINKS TO ~$50,000",
+        "body": "Lowest since Aug 2024. Quantum-computing fears, leverage liquidations "
+                "and a broad risk-off day. BTC -4.7% on the day; ETH +1.6%.",
+        "label": "REPORTED", "source": "Reuters / market data, 4 Dec",
+        "why": "Crypto's worst day in two years, on the same day as the jobs shock.",
+        "scene": "btc",
+    },
+    {
+        "id": 3, "slot": "panel", "panel": 2, "region": "Ukraine / Russia",
+        "headline": "UKRAINE HITS EXPLOSIVES PLANT",
+        "body": "Zelensky confirms overnight strikes on the Sverdlov explosives plant "
+                "(Dzerzhinsk, Russia's only maker of octogen/hexogen) and the Temryuk "
+                "port oil depot supplying Crimea.",
+        "label": "REPORTED", "source": "Reuters; Zelensky statement, 4 Dec",
+        "why": "Deep strikes on the war's munitions supply chain, days before the Fed week.",
+        "scene": "strike",
+    },
+    {
+        "id": 4, "slot": "panel", "panel": 3, "region": "United States / Tech",
+        "headline": "GATES WARNS CONGRESS ON AI",
+        "body": "Bill Gates' open letter to Congress: limit AI power concentration "
+                "(Musk, OpenAI, Anthropic) with 7 domestic governance steps.",
+        "label": "REPORTED", "source": "Open letter, 4 Dec",
+        "why": "The world's richest tech voice asks lawmakers to rein in AI giants.",
+        "scene": "letter",
+    },
+    {
+        "id": 5, "slot": "panel", "panel": 4, "region": "Tech / Markets",
+        "headline": "OPENAI REVENUE STALLS AT ~$50B",
+        "body": "WSJ: OpenAI's Nov annualised revenue ~$50B, roughly flat vs two months "
+                "ago and ~20% below its Q4 target. Nasdaq futures fall; AI stocks slide.",
+        "label": "REPORTED", "source": "WSJ, 4 Dec",
+        "why": "The AI boom's profit question hit markets the same day as the jobs miss.",
+        "scene": "chip",
+    },
+    {
+        "id": 6, "slot": "panel", "panel": 5, "region": "Asia",
+        "headline": "ASIA ROUT: KOSPI -5.2%",
+        "body": "AI-profit fears hammer Asia. KOSPI -5.2%, Nikkei -2.9%, Taiwan -2.6%. "
+                "India's RBI surprises with a +50bp hike to 6.00% as Oct CPI hit 6.09%.",
+        "label": "REPORTED", "source": "Market data; RBI, 4 Dec",
+        "why": "The sell-off started in Asia and set the tone for the whole day.",
+        "scene": "market",
+    },
+    {
+        "id": 7, "slot": "panel", "panel": 6, "region": "Russia",
+        "headline": "BLAST AT NUCLEAR CENTRE",
+        "body": "Russia says 5 staff were killed in a fire during an 'extraordinary "
+                "incident' at the VNIIEF nuclear-weapons centre in Sarov. Cause unclear; "
+                "Rosatom says no threat to the public.",
+        "label": "REPORTED", "source": "Russia / Rosatom via Reuters, 4 Dec",
+        "why": "A rare deadly incident at Russia's main nuclear-weapons lab.",
+        "scene": "sarov",
+    },
+    # --- MEDIUM CARDS (8) ---
+    {
+        "id": 8, "slot": "card", "region": "Canada",
+        "headline": "CANADA ADDS 23,900 JOBS",
+        "body": "Nov jobs beat the ~20K forecast after October's -4,700. Last big data "
+                "before the Bank of Canada's Dec 9 decision.",
+        "label": "REPORTED", "source": "Statistics Canada, 4 Dec",
+    },
+    {
+        "id": 9, "slot": "card", "region": "Eurozone",
+        "headline": "EUROZONE SHOPPERS RETURN",
+        "body": "Oct retail sales +0.4% m/m, matching forecasts, after September's -0.7%. "
+                "Year-on-year only +0.1%.",
+        "label": "OFFICIAL", "source": "Eurostat, 4 Dec",
+    },
+    {
+        "id": 10, "slot": "card", "region": "France",
+        "headline": "FRANCE FACTORIES REBOUND",
+        "body": "Oct industrial output +1.7% m/m, beating the +0.6% forecast, after -0.5% "
+                "in September.",
+        "label": "OFFICIAL", "source": "INSEE, 4 Dec",
+    },
+    {
+        "id": 11, "slot": "card", "region": "Sweden",
+        "headline": "SWEDEN'S NEW GOVT IN OFFICE",
+        "body": "PM Kristersson: long-term growth is the top priority after years of "
+                "weakness. A commission will study adopting the euro.",
+        "label": "REPORTED", "source": "Reuters, 4 Dec",
+    },
+    {
+        "id": 12, "slot": "card", "region": "South America",
+        "headline": "MERCOSUR SUMMIT TURNS TENSE",
+        "body": "Brazil warns it may go it alone on a Canada deal if partners keep "
+                "cutting outside deals. Milei takes the presidency.",
+        "label": "REPORTED", "source": "Reuters, 4 Dec",
+    },
+    {
+        "id": 13, "slot": "card", "region": "Germany / Ukraine",
+        "headline": "GERMANY SENDS AIR DEFENCE",
+        "body": "Berlin sends more air-defence missiles after a strike on its Kyiv "
+                "embassy. Dnipro loses power in Russian strikes.",
+        "label": "REPORTED", "source": "Reuters, 4 Dec",
+    },
+    {
+        "id": 14, "slot": "card", "region": "United States / Tech",
+        "headline": "NVIDIA'S 10-Q DUE TODAY",
+        "body": "Nvidia must file its delayed 10-Q today. After Huang's hostile Senate "
+                "hearing, lawmakers weigh subpoenaing the board.",
+        "label": "REPORTED", "source": "FXStreet / WSJ, 4 Dec",
+    },
+    {
+        "id": 15, "slot": "card", "region": "United States",
+        "headline": "FED HIKE NOW FULLY PRICED",
+        "body": "A Dec 9 hike of at least 25bp is fully priced in. Trump says Fed Chair "
+                "Warsh called him to talk up the jobs numbers.",
+        "label": "REPORTED", "source": "Market pricing; White House, 4 Dec",
+    },
+    # --- NUMBERS STRIP (6 tiles; 2 are standalone stories) ---
+    {
+        "id": 16, "slot": "number", "region": "United States",
+        "headline": "181,000 JOBLESS CLAIMS",
+        "body": "Weekly claims fell to 181K, the lowest since 1969.",
+        "label": "OFFICIAL", "source": "US Labor Dept, 3 Dec (reported 4 Dec)",
+    },
+    {
+        "id": 17, "slot": "number", "region": "India",
+        "headline": "RBI HIKES +50bp TO 6.00%",
+        "body": "Bigger than expected; 2nd straight hike. Oct CPI 6.09%, above the 6% ceiling.",
+        "label": "OFFICIAL", "source": "RBI, 4 Dec",
+    },
+    {
+        "id": 38, "slot": "number", "region": "United States",
+        "headline": "UoM SENTIMENT: PENDING",
+        "body": "Dec prelim consumer sentiment due 23:00 CST (15:00 UTC) — NOT YET OUT "
+                "at press time. Forecast 52.6 vs 51.5.",
+        "label": "PENDING", "source": "Univ. of Michigan, due 4 Dec 15:00 UTC",
+    },
+    # --- TICKER (14 one-liners) ---
+    {"id": 18, "slot": "ticker", "region": "Markets",
+     "headline": "Gold -2.2% to $3,653",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 19, "slot": "ticker", "region": "Markets",
+     "headline": "Dollar at 20-month high",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 20, "slot": "ticker", "region": "Japan",
+     "headline": "USD/JPY ~161; BOJ hike eyed Dec 18",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 21, "slot": "ticker", "region": "United States",
+     "headline": "ADP jobs +76,000",
+     "label": "REPORTED", "source": "ADP, 4 Dec"},
+    {"id": 22, "slot": "ticker", "region": "Tech",
+     "headline": "Anthropic run rate ~$90B",
+     "label": "REPORTED", "source": "WSJ, 4 Dec"},
+    {"id": 23, "slot": "ticker", "region": "Tech",
+     "headline": "Gemini 4 Neon lands; GPT-6.2 panned",
+     "label": "REPORTED", "source": "FXStreet, 4 Dec"},
+    {"id": 24, "slot": "ticker", "region": "China",
+     "headline": "MiniMax rises on new AI model",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 25, "slot": "ticker", "region": "India",
+     "headline": "India Oct CPI 6.09%",
+     "label": "OFFICIAL", "source": "RBI / govt data, 4 Dec"},
+    {"id": 26, "slot": "ticker", "region": "Asia",
+     "headline": "Philippines CPI 7.4%; Thai 3.1%",
+     "label": "OFFICIAL", "source": "National statistics, 4 Dec"},
+    {"id": 27, "slot": "ticker", "region": "Markets",
+     "headline": "10-yr 5.10%; 2-yr 4.88%",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 28, "slot": "ticker", "region": "Markets",
+     "headline": "Nasdaq futures fall on OpenAI",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 29, "slot": "ticker", "region": "Asia",
+     "headline": "MSCI Asia -2.1%; Taiwan -2.6%",
+     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 30, "slot": "ticker", "region": "Markets",
+     "headline": "Russia oil & gas +45% y/y",
+     "label": "REPORTED", "source": "Russian finance data, 4 Dec"},
+    {"id": 31, "slot": "ticker", "region": "Taiwan",
+     "headline": "Hon Hai Nov sales due Sat",
+     "label": "REPORTED", "source": "Company calendar, 4 Dec"},
+    # --- MORE TODAY sidebar (6) ---
+    {"id": 32, "slot": "more", "region": "Middle East",
+     "headline": "ECO summit closes in Tehran",
+     "label": "REPORTED", "source": "Summit schedule, 4 Dec"},
+    {"id": 33, "slot": "more", "region": "United States",
+     "headline": "US Section 232 polysilicon tariffs take effect",
+     "label": "OFFICIAL", "source": "US govt, 4 Dec"},
+    {"id": 34, "slot": "more", "region": "Ukraine",
+     "headline": "Dnipro loses power after Russian strikes on substations",
+     "label": "REPORTED", "source": "Ukrainian officials, 4 Dec"},
+    {"id": 35, "slot": "more", "region": "Ukraine",
+     "headline": "Russian strike hits Kropyvnytskyi; no casualties reported",
+     "label": "REPORTED", "source": "Local officials, 4 Dec"},
+    {"id": 36, "slot": "more", "region": "Russia",
+     "headline": "Russia says it shot down 332 Ukrainian drones overnight",
+     "label": "REPORTED", "source": "Russian Defence Ministry, 4 Dec"},
+    {"id": 37, "slot": "more", "region": "United Kingdom",
+     "headline": "UK construction PMI for Nov released",
+     "label": "REPORTED", "source": "S&P Global, 4 Dec"},
+    # --- DATE CHECK: deliberately EXCLUDED (not 4 Dec news) ---
+    {
+        "id": 39, "slot": "datecheck", "region": "—",
+        "headline": "NOT TODAY: Kane died 1 Dec — not 4 Dec news",
+        "label": "DATE CHECK", "source": "Reported 1 Dec 2026",
+    },
+    {
+        "id": 40, "slot": "datecheck", "region": "—",
+        "headline": "NOT TODAY: Buffett & Michael Caine died 1 Dec",
+        "label": "DATE CHECK", "source": "Reported 1 Dec 2026",
+    },
+]
+
+# Map pins: pin number -> (x_frac, y_frac on map area, story id, label)
+# Pin numbers are 1..7 and match the legend text exactly.
+MAP_PINS = [
+    {"pin": 1, "x": 0.20, "y": 0.42, "story_id": 1, "place": "Washington — US jobs -6,000"},
+    {"pin": 2, "x": 0.235, "y": 0.30, "story_id": 8, "place": "Ottawa — Canada +23,900 jobs"},
+    {"pin": 3, "x": 0.485, "y": 0.28, "story_id": 9, "place": "Brussels — EZ retail +0.4%"},
+    {"pin": 4, "x": 0.52, "y": 0.18, "story_id": 11, "place": "Stockholm — new govt"},
+    {"pin": 5, "x": 0.585, "y": 0.30, "story_id": 3, "place": "Dzerzhinsk / Temryuk — Ukraine strikes"},
+    {"pin": 6, "x": 0.72, "y": 0.52, "story_id": 17, "place": "Mumbai — RBI +50bp to 6.00%"},
+    {"pin": 7, "x": 0.855, "y": 0.38, "story_id": 6, "place": "Seoul — KOSPI -5.2%"},
+]
+
+# UTC timeline (all times UTC, 4 Dec 2026)
+TIMELINE = [
+    {"time": "04:30", "text": "RBI +50bp to 6.00%"},
+    {"time": "07:45", "text": "France IP +1.7%"},
+    {"time": "10:00", "text": "EZ retail +0.4%"},
+    {"time": "13:30", "text": "US jobs -6,000"},
+    {"time": "15:00", "text": "UoM PENDING"},
+    {"time": "day", "text": "Mercosur summit"},
+]
+
+NUMBERS = [
+    {"big": "-6,000", "small": "US payrolls, Nov"},
+    {"big": "4.0%", "small": "US jobless rate"},
+    {"big": "$50K", "small": "Bitcoin, ~2-yr low"},
+    {"big": "-5.2%", "small": "KOSPI, Seoul"},
+    {"big": "+50bp", "small": "RBI rate to 6.00%"},
+    {"big": "PENDING", "small": "UoM sentiment 23:00 CST"},
+]
+
+TOTAL_STORIES = 40
+REGIONS = ["North America", "South America", "United Kingdom", "Eurozone",
+           "France", "Sweden", "Germany", "Ukraine", "Russia", "Middle East",
+           "India", "East Asia", "South-East Asia", "Markets & Crypto"]
