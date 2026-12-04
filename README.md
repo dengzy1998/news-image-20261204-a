@@ -27,8 +27,11 @@ isolates the dangerous non-today items, and a wire ticker. 40 items, 14 regions.
   The footer defines them. The Sarov incident is shown as Russia's account only.
 - **DATE CHECK box** — Kane, Buffett and Michael Caine all died 1 Dec, not 4 Dec;
   they appear ONLY in the isolation box, never as today's news.
-- **UoM sentiment PENDING** — the Dec prelim was not yet released at build time
-  (due 23:00 CST); the numbers tile and the timeline both say so.
+- **UoM sentiment 55.7** — Dec prelim filled in the M8 evening refresh (5 Dec 05:00 CST):
+  a 10-month high (was 51.5), expectations +11.2%, 1-yr inflation view 3.5%.
+  US market moves on the page are mid-session (14:31 UTC), not the close.
+- **Nvidia 10-Q delay** — Semafor: Nvidia set to miss its Dec 4 SEC filing deadline;
+  shares -7% in early trading. Bitcoin's intraday low was $50,001 (Coinbase).
 
 ## Run it
 
@@ -39,7 +42,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.png
 
 ## Files
 
-- `entry.png` — the image (1024×1024 PNG, 187,366 bytes)
+- `entry.png` — the image (1024×1024 PNG; size/sha in submission.txt)
 - `main.ts` — the entrypoint: copies `entry.png` to `/output/entry.png` and checks the gate limits
 - `render.py` — the PIL renderer (draws every panel, the map and the strips)
 - `stories.py` — the verified story ledger (named dicts)

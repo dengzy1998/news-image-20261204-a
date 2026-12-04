@@ -356,8 +356,8 @@ def draw_footer(draw):
               "OFFICIAL = government / central-bank release. REPORTED = named news agency.",
               font=font(F_SANS, 10), fill=GREY)
     draw.text((14, y0 + 16),
-              "Sources: BLS, Statistics Canada, Eurostat, INSEE, RBI, Reuters, WSJ, ADP, S&P Global. "
-              "All events 4 Dec 2026. UoM sentiment was still pending at press time.",
+              "Sources: BLS, Statistics Canada, Eurostat, INSEE, RBI, UoM, Reuters, WSJ, ADP, S&P Global. "
+              "All events 4 Dec 2026. UoM sentiment 55.7 (15:00 UTC); US moves mid-session, not the close.",
               font=font(F_SANS, 10), fill=GREY)
     draw.text((14, y0 + 30), "THE WORLD TODAY — 4 DECEMBER 2026",
               font=font(F_SANS_B, 10), fill=INK)

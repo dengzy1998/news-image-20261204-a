@@ -1,7 +1,8 @@
 # stories.py — ledger for news-image-20261204, route A (broadsheet).
 # Every entry is a NAMED DICT. Labels: OFFICIAL / REPORTED / CLAIM.
 # All facts verified 2026-12-04 (web search) or coordinator-verified in the brief.
-# UoM Dec prelim sentiment was NOT yet out at build time (due 23:00 CST) -> PENDING.
+# M8 evening refresh (5 Dec 05:00 CST): UoM Dec prelim FILLED (55.7, 15:00 UTC);
+# Nvidia 10-Q delay, BTC $50,001 low, US mid-session moves added.
 
 STORIES = [
     # --- HERO: US jobs (OFFICIAL, BLS, released 21:30 CST) ---
@@ -19,9 +20,10 @@ STORIES = [
     {
         "id": 2, "slot": "panel", "panel": 1, "region": "Markets / Crypto",
         "headline": "BITCOIN SINKS TO ~$50,000",
-        "body": "Lowest since Aug 2024. Quantum-computing fears, leverage liquidations "
-                "and a broad risk-off day. BTC -4.7% on the day; ETH +1.6%.",
-        "label": "REPORTED", "source": "Reuters / market data, 4 Dec",
+        "body": "Low $50,001 — lowest since Aug 2024 — then back near $52,000. "
+                "~$4B realized losses Thu (Glassnode); spot ETFs -$715.6M out Dec 3. "
+                "BTC -4.7%; ETH +1.6%.",
+        "label": "REPORTED", "source": "Coinbase / Glassnode / The Block, 4 Dec",
         "why": "Crypto's worst day in two years, on the same day as the jobs shock.",
         "scene": "btc",
     },
@@ -117,10 +119,10 @@ STORIES = [
     },
     {
         "id": 14, "slot": "card", "region": "United States / Tech",
-        "headline": "NVIDIA'S 10-Q DUE TODAY",
-        "body": "Nvidia must file its delayed 10-Q today. After Huang's hostile Senate "
-                "hearing, lawmakers weigh subpoenaing the board.",
-        "label": "REPORTED", "source": "FXStreet / WSJ, 4 Dec",
+        "headline": "NVIDIA 10-Q DELAY EXPECTED",
+        "body": "Semafor: Nvidia set to miss its Dec 4 SEC 10-Q deadline; shares -7% "
+                "in early trading (~$139-140). Nvidia has not confirmed it.",
+        "label": "REPORTED", "source": "Semafor / Reuters, 4 Dec",
     },
     {
         "id": 15, "slot": "card", "region": "United States",
@@ -144,10 +146,12 @@ STORIES = [
     },
     {
         "id": 38, "slot": "number", "region": "United States",
-        "headline": "UoM SENTIMENT: PENDING",
-        "body": "Dec prelim consumer sentiment due 23:00 CST (15:00 UTC) — NOT YET OUT "
-                "at press time. Forecast 52.6 vs 51.5.",
-        "label": "PENDING", "source": "Univ. of Michigan, due 4 Dec 15:00 UTC",
+        "headline": "UoM SENTIMENT 55.7 — 10-MONTH HIGH",
+        "body": "Dec prelim 55.7 vs 51.5 in Nov (consensus 53.0), +8.2% m/m. "
+                "Expectations +11.2% to near a 2-yr high; current conditions +2.8%. "
+                "1-yr inflation view 3.5% (was 3.7%); 5-yr 3.2% (was 3.3%). "
+                "Survey Nov 17–Dec 1.",
+        "label": "OFFICIAL", "source": "Univ. of Michigan, 4 Dec 15:00 UTC",
     },
     # --- TICKER (14 one-liners) ---
     {"id": 18, "slot": "ticker", "region": "Markets",
@@ -180,18 +184,18 @@ STORIES = [
     {"id": 27, "slot": "ticker", "region": "Markets",
      "headline": "10-yr 5.10%; 2-yr 4.88%",
      "label": "REPORTED", "source": "Market data, 4 Dec"},
-    {"id": 28, "slot": "ticker", "region": "Markets",
-     "headline": "Nasdaq futures fall on OpenAI",
-     "label": "REPORTED", "source": "Market data, 4 Dec"},
+    {"id": 28, "slot": "ticker", "region": "Tech",
+     "headline": "Nvidia -7% as 10-Q slips",
+     "label": "REPORTED", "source": "Semafor / Reuters, 4 Dec"},
     {"id": 29, "slot": "ticker", "region": "Asia",
-     "headline": "MSCI Asia -2.1%; Taiwan -2.6%",
+     "headline": "MSCI Asia-Pacific -2.1%",
      "label": "REPORTED", "source": "Market data, 4 Dec"},
     {"id": 30, "slot": "ticker", "region": "Markets",
-     "headline": "Russia oil & gas +45% y/y",
+     "headline": "Russia oil & gas +45%",
      "label": "REPORTED", "source": "Russian finance data, 4 Dec"},
-    {"id": 31, "slot": "ticker", "region": "Taiwan",
-     "headline": "Hon Hai Nov sales due Sat",
-     "label": "REPORTED", "source": "Company calendar, 4 Dec"},
+    {"id": 31, "slot": "ticker", "region": "United States",
+     "headline": "S&P -0.8%, Nasdaq -1.5%, Dow +0.1% (mid-session)",
+     "label": "REPORTED", "source": "Market data, 4 Dec 14:31 UTC"},
     # --- MORE TODAY sidebar (6) ---
     {"id": 32, "slot": "more", "region": "Middle East",
      "headline": "ECO summit closes in Tehran",
@@ -242,17 +246,17 @@ TIMELINE = [
     {"time": "07:45", "text": "France IP +1.7%"},
     {"time": "10:00", "text": "EZ retail +0.4%"},
     {"time": "13:30", "text": "US jobs -6,000"},
-    {"time": "15:00", "text": "UoM PENDING"},
+    {"time": "15:00", "text": "UoM sentiment 55.7"},
     {"time": "day", "text": "Mercosur summit"},
 ]
 
 NUMBERS = [
     {"big": "-6,000", "small": "US payrolls, Nov"},
     {"big": "4.0%", "small": "US jobless rate"},
-    {"big": "$50K", "small": "Bitcoin, ~2-yr low"},
+    {"big": "$50K", "small": "Bitcoin low $50,001"},
     {"big": "-5.2%", "small": "KOSPI, Seoul"},
     {"big": "+50bp", "small": "RBI rate to 6.00%"},
-    {"big": "PENDING", "small": "UoM sentiment 23:00 CST"},
+    {"big": "55.7", "small": "UoM sentiment, 10-mo high"},
 ]
 
 TOTAL_STORIES = 40

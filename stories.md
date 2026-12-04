@@ -4,6 +4,9 @@
 DATE CHECK box (deliberately excluded, not 4 Dec news). 14 regions. Every number
 verified against a named source on 4 Dec 2026 (web search) or coordinator-verified
 from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
+M8 evening refresh (5 Dec 05:00 CST): UoM filled (55.7); Nvidia 10-Q delay, BTC
+$50,001 low, US mid-session moves added — ticker 28/31 replaced in place
+(Nasdaq-futures and Hon Hai items out), count stays 40.
 
 ## Hero
 
@@ -15,7 +18,7 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 
 | # | Story | Label | Source |
 |---|-------|-------|--------|
-| 2 | Bitcoin sinks to **~$50,000**, lowest since Aug 2024 (quantum fears, leverage liquidations, risk-off). BTC -4.7%; ETH +1.6%. | REPORTED | Reuters / market data |
+| 2 | Bitcoin sinks to **~$50,000**: intraday low **$50,001** (Coinbase), lowest since Aug 2024, then back near $52,000 by mid-afternoon UTC. Record ~$4B realized losses Thu Dec 3 (Glassnode, above June 2022 $3.2B peak); US spot BTC ETFs -$715.6M outflows Dec 3. BTC -4.7%; ETH +1.6%. | REPORTED | Coinbase / Glassnode / The Block |
 | 3 | Ukraine hits Russian explosives plant: Zelensky confirms overnight strikes on the Sverdlov plant (Dzerzhinsk, Russia's only octogen/hexogen maker) and Temryuk port oil depot supplying Crimea; 53rd GRAU arsenal also hit. | REPORTED | Reuters; Zelensky statement |
 | 4 | Bill Gates' open letter to Congress: limit AI power concentration (Musk, OpenAI, Anthropic), 7 domestic governance steps. | REPORTED | Open letter, 4 Dec |
 | 5 | OpenAI Nov annualised revenue **~$50B**, roughly flat vs 2 months ago, ~20% below Q4 target. Nasdaq futures fall; AI stocks slide. Anthropic run rate put near $90B. | REPORTED | WSJ, 4 Dec |
@@ -32,7 +35,7 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 | 11 | Sweden's new centre-right government takes office; PM Kristersson: long-term growth is the top priority. A commission will study adopting the euro. | REPORTED | Reuters |
 | 12 | Mercosur summit turns tense in Montevideo: Brazil warns it may go it alone on a Canada deal if partners keep cutting outside deals. Milei takes the presidency. | REPORTED | Reuters |
 | 13 | Germany sends more air-defence missiles after a strike on its Kyiv embassy. Dnipro loses power in Russian strikes. | REPORTED | Reuters |
-| 14 | Nvidia's delayed 10-Q due today. After Huang's hostile Senate hearing, lawmakers weigh subpoenaing the board. | REPORTED | FXStreet / WSJ |
+| 14 | Nvidia set to miss its Dec 4 SEC deadline to file the 10-Q (Semafor); shares **-7%** in early trading (~$139-140). Nvidia has not confirmed the delay. | REPORTED | Semafor / Reuters |
 | 15 | Fed hike fully priced: a Dec 9 hike of at least 25bp is fully priced in. Trump says Fed Chair Warsh called him to talk up the jobs numbers. | REPORTED | Market pricing; White House |
 
 ## The Day in Numbers (6 tiles)
@@ -41,7 +44,7 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 |---|--------|-------|--------|
 | 16 | Weekly jobless claims **181,000** — lowest since 1969. | OFFICIAL | US Labor Dept (released 3 Dec, reported 4 Dec) |
 | 17 | RBI hikes **+50bp to 6.00%** — bigger than expected, 2nd straight hike. Oct CPI 6.09%, above the 6% ceiling. | OFFICIAL | RBI |
-| 38 | **UoM consumer sentiment: PENDING** — Dec prelim due 23:00 CST (15:00 UTC), not yet out at press time. Forecast 52.6 vs 51.5. | PENDING | Univ. of Michigan |
+| 38 | **UoM consumer sentiment 55.7** — Dec prelim, a 10-month high (was 51.5 Nov final, consensus 53.0, +8.2% m/m). Expectations +11.2% to near a 2-yr high; current conditions +2.8%. 1-yr inflation view 3.5% (was 3.7%); 5-yr 3.2% (was 3.3%). Survey Nov 17–Dec 1. | OFFICIAL | Univ. of Michigan |
 
 ## The Wire — ticker (14)
 
@@ -57,10 +60,10 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 | 25 | India Oct CPI 6.09% — above RBI's 6% ceiling. | OFFICIAL | RBI / govt data |
 | 26 | Philippines Nov CPI 7.4% y/y; Thailand 3.1%. | OFFICIAL | National statistics |
 | 27 | 10-yr Treasury 5.10%; 2-yr 4.88% as hike bets build. | REPORTED | Market data |
-| 28 | Nasdaq futures fall on the OpenAI report. | REPORTED | Market data |
-| 29 | MSCI Asia-Pacific -2.1%; Taiwan -2.6%, Shanghai -1.3%. | REPORTED | Market data |
+| 28 | Nvidia -7% as 10-Q filing slips. | REPORTED | Semafor / Reuters |
+| 29 | MSCI Asia-Pacific -2.1%. | REPORTED | Market data |
 | 30 | Russia Nov oil & gas revenue +45% y/y to ₽769bn. | REPORTED | Russian finance data |
-| 31 | Hon Hai Nov sales figures due Saturday. | REPORTED | Company calendar |
+| 31 | US stocks mid-session (14:31 UTC): S&P 500 -0.8%, Nasdaq -1.5%, Dow +0.1% — intraday, NOT the close. | REPORTED | Market data |
 
 ## More Today (6)
 
@@ -95,12 +98,15 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 ## UTC timeline
 
 04:30 RBI +50bp to 6.00% · 07:45 France IP +1.7% · 10:00 EZ retail +0.4% ·
-13:30 US jobs -6,000 · 15:00 UoM PENDING · day: Mercosur summit, Montevideo.
+13:30 US jobs -6,000 · 15:00 UoM sentiment 55.7 · day: Mercosur summit, Montevideo.
 
 ## Notes
 
 - The VNIIEF/Sarov incident is presented as Russia's account (REPORTED), with the
   cause stated as unclear — never as independently confirmed fact.
-- UoM Dec prelim sentiment was not yet released at build time (due 23:00 CST);
-  the numbers tile and the timeline both say PENDING. An evening refresh can fill it.
+- UoM Dec prelim sentiment FILLED in the M8 evening refresh (5 Dec 05:00 CST):
+  55.7, a 10-month high, released 15:00 UTC (23:00 CST). Numbers tile, timeline
+  and footer all updated; no PENDING label remains on the page.
+- US market moves on the page are MID-SESSION (14:31 UTC), not the close — the
+  close had not happened at refresh time. No close figure is shown anywhere.
 - Kane / Buffett / Caine died 1 Dec 2026 and appear ONLY in the DATE CHECK box.
