@@ -1,17 +1,52 @@
 news-image-20261204 route A — "Front-page broadsheet"
-Status: BUILT, NOT SUBMITTED (coordinator runs checks, duels, submission)
+Status: REWORKED (round 1 of 2), NOT SUBMITTED (coordinator runs checks, duels, submission)
 Built: 2026-12-04 22:xx CST by route-A builder session
 M8 evening refresh: 2026-12-05 05:00 CST by refresh builder session
+Rework round 1: 2026-12-05 ~00:40-01:10 CST by rework builder session
 Repo: https://github.com/dengzy1998/news-image-20261204-a (public, created 2026-12-04 after competition open)
-Commit: 9e597c739ff0d67a5a4de704e059894d3ad63111 (main, pushed — PRE-REFRESH)
-  M8 refresh NOT yet committed/pushed: the git step tripped an execution-risk
-  check in this session (05:00 CST). Per the GIT FLAG RULE the push is STOPPED
-  and reported as a blocker — it needs Zhiyong's explicit nod, no workaround.
-entry.png: 1024x1024, sha256 1f51c81c4dcdd579d524a2cef68b7b9089b239907f4a47aba7971a9c5ae86966, 190395 bytes
+Commit: 5c65583 (main, pushed — M8 REFRESH; see note below)
+  Rework round 1 NOT yet committed/pushed: the git step tripped an execution-risk
+  check in this session (first exec call, git log/status). Per the GIT FLAG RULE the
+  push is STOPPED and reported as a blocker — the coordinator pushes afterward;
+  no workaround was attempted. Same flag hit the M8 refresh session; its push was
+  done by the coordinator.
+entry.png: 1024x1024, sha256 141a6e928fa2421e2ed7463a2a2caf5ef3cef7f585fca26748969b04b7710c8b, 199088 bytes
   (re-rendered deterministically: two runs, identical sha256)
-  S2 verify: MAKEFUN_OUTPUT_DIR=/tmp/s2-a2 node main.ts -> exit 0, gate OK,
-  output sha256 equals entry.png sha.
+  S2 verify: MAKEFUN_OUTPUT_DIR=/tmp/s2-a3 node main.ts -> exit 0, gate OK,
+  output sha256 equals entry.png sha (verified on the final render).
 Stories: 40 items (38 news + 2 DATE CHECK exclusions), 14 regions, 6 big panels, 8 cards, 7 map pins, 6 timeline events, 14 ticker items, 6 MORE TODAY
+Rework round 1 changes (all verified, see stories.md):
+  - MORE PICTORIAL: panels taller (142->156px, scene 56->76px) with bolder flat
+    pictograms: panel 1 big coin + steep red down-arrow + "$50,001" + "-4.7%";
+    panel 2 bigger explosion burst + factory; panel 3 bigger dome + letter;
+    panel 4 bigger AI chip + "$50B FLAT"; panel 5 taller candlesticks +
+    "KOSPI -5.2%" + "MORNING" tag; panel 6 bigger building + warning triangle.
+    Each of the 8 medium cards gained a small flat pictogram (bars / bag /
+    factory / Sweden flag / globe / shield / chip / candlesticks) in the
+    top-right corner; headlines step 12->11->10pt to clear the icon, and body
+    line 1 wraps narrower so no text runs under an icon.
+  - BIGGER MASTHEAD DATE: "FRIDAY 4 DECEMBER 2026" 40->48pt serif (614px wide).
+  - TIME-OF-DAY LABELS: DAWN / MORNING / AFTERNOON / TONIGHT bands centred on
+    the timeline axis (00-06 / 06-12 / 12-18 / 18-24 UTC); hero sub-line adds
+    "13:30 UTC"; panel 5 scene carries "MORNING"; panel 2 keeps "OVERNIGHT".
+  - CARD 15 FIXED (staleness): Trump-Warsh Fed call happened Dec 3, not Dec 4 —
+    removed. Card 15 is now "WALL ST MIXED AT MIDDAY" (S&P -0.8%, Nasdaq -1.5%,
+    Dow +0.1% at 14:31 UTC; Nvidia -7% drags tech; Dec 9 hike of 25bp+ fully
+    priced in), REPORTED, market data 4 Dec 14:31 UTC.
+  - KEPT: 40 stories / 14 regions, UoM 55.7 (numbers strip + timeline 15:00 dot
+    + footer), NFP -6,000 hero with actuals, BTC $50,001 low, Nvidia 10-Q
+    delay card, DATE CHECK box, map pins, footer. No stories dropped.
+  - TEXT-FIT FIXES found by measurement + zoomed visual QA: panel 2 body and
+    panel 6 body shortened (were wrapping to 4 lines, 4th line cut); card 14
+    body shortened (price parenthetical dropped, kept in stories.md). All 6
+    panels and 8 cards now fit their 3-line budget; all card line-1 widths
+    <= 198px (clear of the icons). First render pass caught icon/body-line-1
+    collisions on cards 10-15 — fixed with a narrow-first-line wrap.
+QA: full-page + zoomed visual pass on the final PNG — masthead date dominant,
+hero + 13:30 UTC legible, all 6 scenes read at small size, all 8 card icons
+clear of text, card 15 rewrite complete with no truncation, 7 map pins + legend
+complete, timeline bands + 6 events + times legible, ticker rows complete,
+footer 3 lines fit. No truncation anywhere on the page.
 M8 refresh changes (all verified, see stories.md):
   - UoM Dec prelim FILLED: 55.7, 10-month high (was 51.5, consensus 53.0, +8.2% m/m);
     expectations +11.2% to near 2-yr high, current conditions +2.8%;
@@ -19,7 +54,7 @@ M8 refresh changes (all verified, see stories.md):
     Numbers tile 6, timeline 15:00 UTC dot, numbers strip and footer all updated.
     No PENDING label remains on the page.
   - Nvidia 10-Q delay: card 14 rewritten (Semafor/Reuters: expected to miss Dec 4
-    SEC deadline; shares -7% early, ~$139-140; Nvidia has not confirmed) + ticker lead.
+    SEC deadline; shares -7% early, ~$139-140 in stories.md; Nvidia has not confirmed) + ticker lead.
   - BTC: panel 1 rewritten — intraday low $50,001 (Coinbase, lowest since Aug 2024),
     back near $52,000; record ~$4B realized losses Thu Dec 3 (Glassnode, above
     June 2022 $3.2B); US spot BTC ETFs -$715.6M outflows Dec 3. Numbers tile: $50K / low $50,001.
@@ -29,11 +64,5 @@ M8 refresh changes (all verified, see stories.md):
   - Replaced in place (count stays 40): ticker 28 Nasdaq-futures -> Nvidia;
     ticker 31 Hon Hai -> US mid-session; ticker 29 shortened (Taiwan/Shanghai
     already in panel 6), ticker 30 shortened. Shanghai -1.3% no longer on the page.
-  - NOT added: Trump-Warsh Fed call (Dec 3; card 15's pre-existing S1 mention left
-    untouched), BAAJA miners/grid bill (Dec 1-3), Asia open (not yet open).
-QA: visual pass on the rendered PNG — all pins, numbers, labels and dates checked
-against the ledger; ticker rows complete with no truncation; timeline labels clear;
-footer fits on one line. UoM 55.7, Nvidia -7%, BTC $50,001 and US mid-session
-figures all present and legible.
 Lessons applied from 2026-12-03 fupan: no old obituaries on panels (Kane/Buffett/Caine only in DATE CHECK box); breadth 40 items; pin numbers checked item-by-item.
 DO NOT SUBMIT from this session.

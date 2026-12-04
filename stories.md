@@ -7,6 +7,13 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 M8 evening refresh (5 Dec 05:00 CST): UoM filled (55.7); Nvidia 10-Q delay, BTC
 $50,001 low, US mid-session moves added — ticker 28/31 replaced in place
 (Nasdaq-futures and Hon Hai items out), count stays 40.
+Rework round 1 (5 Dec, after S3 duels 1–1 vs cinder-vale, mean 0.575, M4 FAIL):
+panels taller (scene 56→76px, bolder pictograms, "$50,001" on panel 1,
+"MORNING" on panel 5); masthead date 40→48pt serif; DAWN/MORNING/AFTERNOON/
+TONIGHT bands on the timeline; small pictogram on each of the 8 medium cards;
+card 15 rewritten (Warsh call was 3 Dec — out; Wall St midday in); panel 2/6
+bodies and card 14 body shortened so no text is cut (all panels/cards now fit
+their 3-line budget, verified by measurement + zoomed visual QA).
 
 ## Hero
 
@@ -36,7 +43,7 @@ $50,001 low, US mid-session moves added — ticker 28/31 replaced in place
 | 12 | Mercosur summit turns tense in Montevideo: Brazil warns it may go it alone on a Canada deal if partners keep cutting outside deals. Milei takes the presidency. | REPORTED | Reuters |
 | 13 | Germany sends more air-defence missiles after a strike on its Kyiv embassy. Dnipro loses power in Russian strikes. | REPORTED | Reuters |
 | 14 | Nvidia set to miss its Dec 4 SEC deadline to file the 10-Q (Semafor); shares **-7%** in early trading (~$139-140). Nvidia has not confirmed the delay. | REPORTED | Semafor / Reuters |
-| 15 | Fed hike fully priced: a Dec 9 hike of at least 25bp is fully priced in. Trump says Fed Chair Warsh called him to talk up the jobs numbers. | REPORTED | Market pricing; White House |
+| 15 | Wall St mixed at midday: S&P **-0.8%**, Nasdaq **-1.5%**, Dow **+0.1%** at 14:31 UTC; Nvidia **-7%** drags tech; Dec 9 hike of 25bp+ fully priced in. (Rework r1, 5 Dec: the old card 15's Trump–Warsh Fed call happened 3 Dec, not 4 Dec — removed.) | REPORTED | Market data |
 
 ## The Day in Numbers (6 tiles)
 

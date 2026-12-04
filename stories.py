@@ -30,9 +30,9 @@ STORIES = [
     {
         "id": 3, "slot": "panel", "panel": 2, "region": "Ukraine / Russia",
         "headline": "UKRAINE HITS EXPLOSIVES PLANT",
-        "body": "Zelensky confirms overnight strikes on the Sverdlov explosives plant "
-                "(Dzerzhinsk, Russia's only maker of octogen/hexogen) and the Temryuk "
-                "port oil depot supplying Crimea.",
+        "body": "Zelensky confirms overnight strikes on the Sverdlov plant "
+                "(Dzerzhinsk, Russia's only octogen/hexogen maker) and the Temryuk "
+                "oil depot supplying Crimea.",
         "label": "REPORTED", "source": "Reuters; Zelensky statement, 4 Dec",
         "why": "Deep strikes on the war's munitions supply chain, days before the Fed week.",
         "scene": "strike",
@@ -67,9 +67,8 @@ STORIES = [
     {
         "id": 7, "slot": "panel", "panel": 6, "region": "Russia",
         "headline": "BLAST AT NUCLEAR CENTRE",
-        "body": "Russia says 5 staff were killed in a fire during an 'extraordinary "
-                "incident' at the VNIIEF nuclear-weapons centre in Sarov. Cause unclear; "
-                "Rosatom says no threat to the public.",
+        "body": "Russia says 5 staff were killed in a fire at the VNIIEF nuclear-weapons "
+                "centre in Sarov. Cause unclear; Rosatom says no threat to the public.",
         "label": "REPORTED", "source": "Russia / Rosatom via Reuters, 4 Dec",
         "why": "A rare deadly incident at Russia's main nuclear-weapons lab.",
         "scene": "sarov",
@@ -121,15 +120,15 @@ STORIES = [
         "id": 14, "slot": "card", "region": "United States / Tech",
         "headline": "NVIDIA 10-Q DELAY EXPECTED",
         "body": "Semafor: Nvidia set to miss its Dec 4 SEC 10-Q deadline; shares -7% "
-                "in early trading (~$139-140). Nvidia has not confirmed it.",
+                "in early trading. Nvidia has not confirmed it.",
         "label": "REPORTED", "source": "Semafor / Reuters, 4 Dec",
     },
     {
         "id": 15, "slot": "card", "region": "United States",
-        "headline": "FED HIKE NOW FULLY PRICED",
-        "body": "A Dec 9 hike of at least 25bp is fully priced in. Trump says Fed Chair "
-                "Warsh called him to talk up the jobs numbers.",
-        "label": "REPORTED", "source": "Market pricing; White House, 4 Dec",
+        "headline": "WALL ST MIXED AT MIDDAY",
+        "body": "S&P -0.8%, Nasdaq -1.5%, Dow +0.1% at 14:31 UTC. Nvidia -7% drags "
+                "tech; Dec 9 hike of 25bp+ fully priced in.",
+        "label": "REPORTED", "source": "Market data, 4 Dec 14:31 UTC",
     },
     # --- NUMBERS STRIP (6 tiles; 2 are standalone stories) ---
     {
