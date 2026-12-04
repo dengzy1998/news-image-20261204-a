@@ -14,8 +14,9 @@ isolates the dangerous non-today items, and a wire ticker. 40 items, 14 regions.
 
 ## What's in the picture
 
-- **Hero story** — US Nov jobs: payrolls -6,000 vs +90K expected, jobless 4.0%,
-  wages +0.2% to $38.10, revisions -78K. Last jobs report before the Dec 8-9 FOMC.
+- **Hero story** — US Nov jobs: payrolls -6,000 vs +90K expected, released 13:30 UTC
+  Fri 4 Dec, jobless 4.0%, wages +0.2% to $38.10. Wall St shrugged it off:
+  S&P +0.06% at the close. Last jobs report before the Dec 8-9 FOMC.
 - **6 illustrated panels** — Bitcoin sinks to ~$50,000; Ukraine hits the Sverdlov
   explosives plant and Temryuk port; Gates warns Congress on AI power; OpenAI revenue
   stalls at ~$50B; Asia rout (KOSPI -5.2%) + RBI +50bp; blast at Russia's VNIIEF
@@ -29,7 +30,11 @@ isolates the dangerous non-today items, and a wire ticker. 40 items, 14 regions.
   they appear ONLY in the isolation box, never as today's news.
 - **UoM sentiment 55.7** — Dec prelim filled in the M8 evening refresh (5 Dec 05:00 CST):
   a 10-month high (was 51.5), expectations +11.2%, 1-yr inflation view 3.5%.
-  US market moves on the page are mid-session (14:31 UTC), not the close.
+  US market moves on the page are the FINAL CLOSE (21:00 UTC): S&P +0.06% to
+  7,405.98, Nasdaq +0.34% to 24,773.02, Dow -0.20% to 51,156.87 (7-day win
+  streak ended) — rework round 2, 5 Dec, cross-checked against Zacks / B-Empire /
+  TipRanks. Tokyo's Dec 5 open is NOT on the page: no verifiable open print
+  existed at build time (TSE opens 08:00 CST Dec 5), so nothing was invented.
 - **Nvidia 10-Q delay** — Semafor: Nvidia set to miss its Dec 4 SEC filing deadline;
   shares -7% in early trading. Bitcoin's intraday low was $50,001 (Coinbase).
 

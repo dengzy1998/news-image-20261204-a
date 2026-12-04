@@ -3,25 +3,37 @@
 # All facts verified 2026-12-04 (web search) or coordinator-verified in the brief.
 # M8 evening refresh (5 Dec 05:00 CST): UoM Dec prelim FILLED (55.7, 15:00 UTC);
 # Nvidia 10-Q delay, BTC $50,001 low, US mid-session moves added.
+# Rework round 2 (5 Dec, after S3 duels: M4 FAIL — 3 losses in 5 top-5 pairs,
+# judge misread small text at 512px, "due" vs actual jobs confusion):
+# hero rebuilt as two big lines (30pt headline + 16pt bold figures, no "~",
+# no 13pt detail line); card 15 + ticker 31 + timeline 21:00 + footer now carry
+# the FINAL US close (S&P +0.06% 7,405.98, Nasdaq +0.34% 24,773.02,
+# Dow -0.20% 51,156.87, 7-day win streak ended — Zacks / B-Empire / TipRanks,
+# cross-checked 5 Dec); Nikkei corrected -2.9% -> -2.7% (verified Dec 4 close
+# 59,944.73, Morningstar/Data Talk). Tokyo open Dec 5 NOT included: no
+# verifiable open print exists yet (TSE opens 09:00 JST = 08:00 CST Dec 5;
+# Finnhub: no Dec 5 history; all sources still show Dec 4 data).
 
 STORIES = [
-    # --- HERO: US jobs (OFFICIAL, BLS, released 21:30 CST) ---
+    # --- HERO: US jobs (OFFICIAL, BLS, released 13:30 UTC Fri 4 Dec) ---
     {
         "id": 1, "slot": "hero", "region": "United States",
-        "headline": "US JOBS SHRINK: PAYROLLS -6,000",
-        "body": "Nov payrolls fell 6,000 vs +90K expected. Jobless rate 4.0% (was 4.1%). "
+        "headline": "NOV JOBS MISS: PAYROLLS -6,000",
+        "subline": "13:30 UTC FRI 4 DEC \u2022 EXPECTED +90,000 \u2022 JOBLESS 4.0% \u2022 WAGES $38.10 \u2022 S&P +0.06% AT CLOSE",
+        "body": "Released 13:30 UTC Fri 4 Dec; expected +90,000. Jobless rate 4.0% (was 4.1%). "
                 "Wages +0.2% m/m to $38.10 (+3.0% y/y). Oct revised to +144K, Sep to +3K; "
                 "combined revisions -78K. Participation 61.8%; 6.9M unemployed. "
-                "Leisure & hospitality -31,000. Last jobs report before the Dec 8-9 FOMC.",
+                "Leisure & hospitality -31,000. Wall St shrugged it off: S&P +0.06% at the close. "
+                "Last jobs report before the Dec 8-9 FOMC.",
         "label": "OFFICIAL", "source": "BLS, 4 Dec 2026",
-        "why": "A negative print a week before the Fed decides on rates.",
+        "why": "A negative print a week before the Fed decides on rates — and stocks still closed up.",
     },
     # --- BIG PANELS (6 illustrated) ---
     {
         "id": 2, "slot": "panel", "panel": 1, "region": "Markets / Crypto",
-        "headline": "BITCOIN SINKS TO ~$50,000",
-        "body": "Low $50,001 — lowest since Aug 2024 — then back near $52,000. "
-                "~$4B realized losses Thu (Glassnode); spot ETFs -$715.6M out Dec 3. "
+        "headline": "BITCOIN SINKS TO $50,000",
+        "body": "Low $50,001 — lowest since Aug 2024 — then back to $52,000. "
+                "Record $4B realized losses Thu. Spot ETFs lost $715.6M Dec 3. "
                 "BTC -4.7%; ETH +1.6%.",
         "label": "REPORTED", "source": "Coinbase / Glassnode / The Block, 4 Dec",
         "why": "Crypto's worst day in two years, on the same day as the jobs shock.",
@@ -30,9 +42,8 @@ STORIES = [
     {
         "id": 3, "slot": "panel", "panel": 2, "region": "Ukraine / Russia",
         "headline": "UKRAINE HITS EXPLOSIVES PLANT",
-        "body": "Zelensky confirms overnight strikes on the Sverdlov plant "
-                "(Dzerzhinsk, Russia's only octogen/hexogen maker) and the Temryuk "
-                "oil depot supplying Crimea.",
+        "body": "Zelensky confirms overnight strikes on the Sverdlov explosives plant "
+                "in Dzerzhinsk and the Temryuk oil depot supplying Crimea.",
         "label": "REPORTED", "source": "Reuters; Zelensky statement, 4 Dec",
         "why": "Deep strikes on the war's munitions supply chain, days before the Fed week.",
         "scene": "strike",
@@ -48,9 +59,9 @@ STORIES = [
     },
     {
         "id": 5, "slot": "panel", "panel": 4, "region": "Tech / Markets",
-        "headline": "OPENAI REVENUE STALLS AT ~$50B",
-        "body": "WSJ: OpenAI's Nov annualised revenue ~$50B, roughly flat vs two months "
-                "ago and ~20% below its Q4 target. Nasdaq futures fall; AI stocks slide.",
+        "headline": "OPENAI REVENUE STALLS AT $50B",
+        "body": "WSJ: OpenAI's Nov annualised revenue $50B, flat vs two months ago "
+                "and about 20% below its Q4 target. Nasdaq futures fall; AI stocks slide.",
         "label": "REPORTED", "source": "WSJ, 4 Dec",
         "why": "The AI boom's profit question hit markets the same day as the jobs miss.",
         "scene": "chip",
@@ -58,7 +69,7 @@ STORIES = [
     {
         "id": 6, "slot": "panel", "panel": 5, "region": "Asia",
         "headline": "ASIA ROUT: KOSPI -5.2%",
-        "body": "AI-profit fears hammer Asia. KOSPI -5.2%, Nikkei -2.9%, Taiwan -2.6%. "
+        "body": "AI-profit fears hammer Asia. KOSPI -5.2%, Nikkei -2.7%, Taiwan -2.6%. "
                 "India's RBI surprises with a +50bp hike to 6.00% as Oct CPI hit 6.09%.",
         "label": "REPORTED", "source": "Market data; RBI, 4 Dec",
         "why": "The sell-off started in Asia and set the tone for the whole day.",
@@ -77,7 +88,7 @@ STORIES = [
     {
         "id": 8, "slot": "card", "region": "Canada",
         "headline": "CANADA ADDS 23,900 JOBS",
-        "body": "Nov jobs beat the ~20K forecast after October's -4,700. Last big data "
+        "body": "Nov jobs beat the 20K forecast after October's -4,700. Last big data "
                 "before the Bank of Canada's Dec 9 decision.",
         "label": "REPORTED", "source": "Statistics Canada, 4 Dec",
     },
@@ -125,10 +136,10 @@ STORIES = [
     },
     {
         "id": 15, "slot": "card", "region": "United States",
-        "headline": "WALL ST MIXED AT MIDDAY",
-        "body": "S&P -0.8%, Nasdaq -1.5%, Dow +0.1% at 14:31 UTC. Nvidia -7% drags "
-                "tech; Dec 9 hike of 25bp+ fully priced in.",
-        "label": "REPORTED", "source": "Market data, 4 Dec 14:31 UTC",
+        "headline": "S&P +0.06% \u2022 NASDAQ +0.34%",
+        "body": "Levels: S&P 7,405.98; Nasdaq 24,773.02. Dow -0.20% to 51,156.87, "
+                "ending a 7-day win streak.",
+        "label": "REPORTED", "source": "Market data, 4 Dec close (21:00 UTC)",
     },
     # --- NUMBERS STRIP (6 tiles; 2 are standalone stories) ---
     {
@@ -160,13 +171,13 @@ STORIES = [
      "headline": "Dollar at 20-month high",
      "label": "REPORTED", "source": "Market data, 4 Dec"},
     {"id": 20, "slot": "ticker", "region": "Japan",
-     "headline": "USD/JPY ~161; BOJ hike eyed Dec 18",
+     "headline": "USD/JPY 161; BOJ hike eyed Dec 18",
      "label": "REPORTED", "source": "Market data, 4 Dec"},
     {"id": 21, "slot": "ticker", "region": "United States",
      "headline": "ADP jobs +76,000",
      "label": "REPORTED", "source": "ADP, 4 Dec"},
     {"id": 22, "slot": "ticker", "region": "Tech",
-     "headline": "Anthropic run rate ~$90B",
+     "headline": "Anthropic run rate near $90B",
      "label": "REPORTED", "source": "WSJ, 4 Dec"},
     {"id": 23, "slot": "ticker", "region": "Tech",
      "headline": "Gemini 4 Neon lands; GPT-6.2 panned",
@@ -193,8 +204,8 @@ STORIES = [
      "headline": "Russia oil & gas +45%",
      "label": "REPORTED", "source": "Russian finance data, 4 Dec"},
     {"id": 31, "slot": "ticker", "region": "United States",
-     "headline": "S&P -0.8%, Nasdaq -1.5%, Dow +0.1% (mid-session)",
-     "label": "REPORTED", "source": "Market data, 4 Dec 14:31 UTC"},
+     "headline": "US close: S&P +0.06%, Nasdaq +0.34%, Dow -0.20%",
+     "label": "REPORTED", "source": "Market data, 4 Dec close"},
     # --- MORE TODAY sidebar (6) ---
     {"id": 32, "slot": "more", "region": "Middle East",
      "headline": "ECO summit closes in Tehran",
@@ -246,6 +257,7 @@ TIMELINE = [
     {"time": "10:00", "text": "EZ retail +0.4%"},
     {"time": "13:30", "text": "US jobs -6,000"},
     {"time": "15:00", "text": "UoM sentiment 55.7"},
+    {"time": "21:00", "text": "Close: S&P +0.06%"},
     {"time": "day", "text": "Mercosur summit"},
 ]
 

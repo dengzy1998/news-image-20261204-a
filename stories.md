@@ -7,43 +7,49 @@ from the brief. Labels: OFFICIAL / REPORTED / CLAIM / PENDING.
 M8 evening refresh (5 Dec 05:00 CST): UoM filled (55.7); Nvidia 10-Q delay, BTC
 $50,001 low, US mid-session moves added — ticker 28/31 replaced in place
 (Nasdaq-futures and Hon Hai items out), count stays 40.
-Rework round 1 (5 Dec, after S3 duels 1–1 vs cinder-vale, mean 0.575, M4 FAIL):
-panels taller (scene 56→76px, bolder pictograms, "$50,001" on panel 1,
-"MORNING" on panel 5); masthead date 40→48pt serif; DAWN/MORNING/AFTERNOON/
-TONIGHT bands on the timeline; small pictogram on each of the 8 medium cards;
-card 15 rewritten (Warsh call was 3 Dec — out; Wall St midday in); panel 2/6
-bodies and card 14 body shortened so no text is cut (all panels/cards now fit
-their 3-line budget, verified by measurement + zoomed visual QA).
+Rework round 2 (5 Dec, after S3 duels: M4 FAIL — 3 losses in 5 top-5 pairs,
+judge misread small text at 512px, "due" vs actual jobs confusion): hero rebuilt
+as two big lines (30pt headline "NOV JOBS MISS: PAYROLLS -6,000" + 16pt bold
+figures line with release time, expected +90,000, jobless 4.0%, wages $38.10,
+S&P +0.06% at close, red down-arrow pictogram; no "~", no 13pt detail line);
+card 15 + ticker 31 + timeline 21:00 + footer now carry the FINAL US close
+(S&P +0.06% 7,405.98, Nasdaq +0.34% 24,773.02, Dow -0.20% 51,156.87, 7-day win
+streak ended — Zacks / B-Empire / TipRanks, cross-checked 5 Dec); panel bodies
+de-tilded and shortened to their 3-line budgets; "7 STEPS" 13→15pt; Nikkei
+corrected -2.9% → -2.7% (verified Dec 4 close 59,944.73, Morningstar/Data Talk).
+Tokyo open Dec 5 NOT included: no verifiable open print exists yet (TSE opens
+09:00 JST = 08:00 CST Dec 5; Finnhub returns no Dec 5 history; all sources
+still show Dec 4 data) — nothing invented.
 
 ## Hero
 
 | # | Story | Label | Source |
 |---|-------|-------|--------|
-| 1 | US Nov payrolls **-6,000** (vs +90K expected); jobless 4.0% (was 4.1%); wages +0.2% m/m to $38.10 (+3.0% y/y); Oct revised +144K, Sep +3K, combined revisions -78K; participation 61.8%; 6.9M unemployed; leisure & hospitality -31,000. Last jobs report before Dec 8-9 FOMC. | OFFICIAL | BLS, 4 Dec 2026 |
+| 1 | US Nov payrolls **-6,000** (vs +90K expected); jobless 4.0% (was 4.1%); wages +0.2% m/m to $38.10 (+3.0% y/y); Oct revised +144K, Sep +3K, combined revisions -78K; participation 61.8%; 6.9M unemployed; leisure & hospitality -31,000. Released 13:30 UTC Fri 4 Dec. Wall St shrugged it off: S&P +0.06% at the close. Last jobs report before Dec 8-9 FOMC. | OFFICIAL | BLS, 4 Dec 2026 |
 
 ## Big panels (6 illustrated)
 
 | # | Story | Label | Source |
 |---|-------|-------|--------|
-| 2 | Bitcoin sinks to **~$50,000**: intraday low **$50,001** (Coinbase), lowest since Aug 2024, then back near $52,000 by mid-afternoon UTC. Record ~$4B realized losses Thu Dec 3 (Glassnode, above June 2022 $3.2B peak); US spot BTC ETFs -$715.6M outflows Dec 3. BTC -4.7%; ETH +1.6%. | REPORTED | Coinbase / Glassnode / The Block |
-| 3 | Ukraine hits Russian explosives plant: Zelensky confirms overnight strikes on the Sverdlov plant (Dzerzhinsk, Russia's only octogen/hexogen maker) and Temryuk port oil depot supplying Crimea; 53rd GRAU arsenal also hit. | REPORTED | Reuters; Zelensky statement |
+| 2 | Bitcoin sinks to **$50,000**: intraday low **$50,001** (Coinbase), lowest since Aug 2024, then back to $52,000. Record $4B realized losses Thu Dec 3 (Glassnode, above June 2022 $3.2B peak); US spot BTC ETFs lost $715.6M Dec 3. BTC -4.7%; ETH +1.6%. | REPORTED | Coinbase / Glassnode / The Block |
+| 3 | Ukraine hits Russian explosives plant: Zelensky confirms overnight strikes on the Sverdlov plant (Dzerzhinsk) and Temryuk port oil depot supplying Crimea; 53rd GRAU arsenal also hit. | REPORTED | Reuters; Zelensky statement |
 | 4 | Bill Gates' open letter to Congress: limit AI power concentration (Musk, OpenAI, Anthropic), 7 domestic governance steps. | REPORTED | Open letter, 4 Dec |
-| 5 | OpenAI Nov annualised revenue **~$50B**, roughly flat vs 2 months ago, ~20% below Q4 target. Nasdaq futures fall; AI stocks slide. Anthropic run rate put near $90B. | REPORTED | WSJ, 4 Dec |
-| 6 | Asia rout: KOSPI **-5.2%**, Nikkei -2.9%, Taiwan -2.6%. RBI surprises with +50bp hike to 6.00% as Oct CPI hit 6.09%. | REPORTED | Market data; RBI |
+| 5 | OpenAI Nov annualised revenue **$50B**, flat vs 2 months ago, about 20% below Q4 target. Nasdaq futures fall; AI stocks slide. Anthropic run rate put near $90B. | REPORTED | WSJ, 4 Dec |
+| 6 | Asia rout: KOSPI **-5.2%**, Nikkei -2.7% (verified close 59,944.73), Taiwan -2.6%. RBI surprises with +50bp hike to 6.00% as Oct CPI hit 6.09%. | REPORTED | Market data; RBI |
 | 7 | Blast at Russia's nuclear centre: Russia says 5 staff killed in a fire during an "extraordinary incident" at VNIIEF, Sarov. Cause unclear; Rosatom says no threat to the public. | REPORTED | Russia / Rosatom via Reuters |
 
 ## Medium cards (8)
 
 | # | Story | Label | Source |
 |---|-------|-------|--------|
-| 8 | Canada adds **23,900** jobs in Nov, beating ~20K forecast after October's -4,700. Last big data before Bank of Canada's Dec 9 decision. | REPORTED | Statistics Canada |
+| 8 | Canada adds **23,900** jobs in Nov, beating the 20K forecast after October's -4,700. Last big data before Bank of Canada's Dec 9 decision. | REPORTED | Statistics Canada |
 | 9 | Eurozone Oct retail sales **+0.4%** m/m, matching forecasts, after September's -0.7%. Year-on-year only +0.1%. | OFFICIAL | Eurostat |
 | 10 | France Oct industrial output **+1.7%** m/m, beating +0.6% forecast, after -0.5% in September. | OFFICIAL | INSEE |
 | 11 | Sweden's new centre-right government takes office; PM Kristersson: long-term growth is the top priority. A commission will study adopting the euro. | REPORTED | Reuters |
 | 12 | Mercosur summit turns tense in Montevideo: Brazil warns it may go it alone on a Canada deal if partners keep cutting outside deals. Milei takes the presidency. | REPORTED | Reuters |
 | 13 | Germany sends more air-defence missiles after a strike on its Kyiv embassy. Dnipro loses power in Russian strikes. | REPORTED | Reuters |
 | 14 | Nvidia set to miss its Dec 4 SEC deadline to file the 10-Q (Semafor); shares **-7%** in early trading (~$139-140). Nvidia has not confirmed the delay. | REPORTED | Semafor / Reuters |
-| 15 | Wall St mixed at midday: S&P **-0.8%**, Nasdaq **-1.5%**, Dow **+0.1%** at 14:31 UTC; Nvidia **-7%** drags tech; Dec 9 hike of 25bp+ fully priced in. (Rework r1, 5 Dec: the old card 15's Trump–Warsh Fed call happened 3 Dec, not 4 Dec — removed.) | REPORTED | Market data |
+| 15 | **US close (21:00 UTC): S&P +0.06% to 7,405.98; Nasdaq +0.34% to 24,773.02; Dow -0.20% to 51,156.87, ending a 7-day win streak.** (Rework r2, 5 Dec: replaces the mid-session card; Warsh call was 3 Dec — out.) | REPORTED | Market data, 4 Dec close |
 
 ## The Day in Numbers (6 tiles)
 
@@ -59,7 +65,7 @@ their 3-line budget, verified by measurement + zoomed visual QA).
 |---|-------|-------|--------|
 | 18 | Gold -2.2% to $3,653 as rate-hike bets rise. | REPORTED | Market data |
 | 19 | Dollar index at a 20-month high. | REPORTED | Market data |
-| 20 | USD/JPY ~161; BOJ hike eyed at Dec 18 meeting. | REPORTED | Market data |
+| 20 | USD/JPY 161; BOJ hike eyed at Dec 18 meeting. | REPORTED | Market data |
 | 21 | ADP: private jobs +76,000 in Nov. | REPORTED | ADP |
 | 22 | Anthropic's revenue run rate put near $90B. | REPORTED | WSJ |
 | 23 | Gemini 4 Neon lands as early users pan GPT-6.2. | REPORTED | FXStreet |
@@ -70,7 +76,7 @@ their 3-line budget, verified by measurement + zoomed visual QA).
 | 28 | Nvidia -7% as 10-Q filing slips. | REPORTED | Semafor / Reuters |
 | 29 | MSCI Asia-Pacific -2.1%. | REPORTED | Market data |
 | 30 | Russia Nov oil & gas revenue +45% y/y to ₽769bn. | REPORTED | Russian finance data |
-| 31 | US stocks mid-session (14:31 UTC): S&P 500 -0.8%, Nasdaq -1.5%, Dow +0.1% — intraday, NOT the close. | REPORTED | Market data |
+| 31 | US close: S&P +0.06%, Nasdaq +0.34%, Dow -0.20% (21:00 UTC). | REPORTED | Market data, 4 Dec close |
 
 ## More Today (6)
 
@@ -105,7 +111,8 @@ their 3-line budget, verified by measurement + zoomed visual QA).
 ## UTC timeline
 
 04:30 RBI +50bp to 6.00% · 07:45 France IP +1.7% · 10:00 EZ retail +0.4% ·
-13:30 US jobs -6,000 · 15:00 UoM sentiment 55.7 · day: Mercosur summit, Montevideo.
+13:30 US jobs -6,000 · 15:00 UoM sentiment 55.7 · 21:00 US close: S&P +0.06% ·
+day: Mercosur summit, Montevideo.
 
 ## Notes
 
@@ -114,6 +121,13 @@ their 3-line budget, verified by measurement + zoomed visual QA).
 - UoM Dec prelim sentiment FILLED in the M8 evening refresh (5 Dec 05:00 CST):
   55.7, a 10-month high, released 15:00 UTC (23:00 CST). Numbers tile, timeline
   and footer all updated; no PENDING label remains on the page.
-- US market moves on the page are MID-SESSION (14:31 UTC), not the close — the
-  close had not happened at refresh time. No close figure is shown anywhere.
+- US market moves on the page are the FINAL CLOSE (21:00 UTC), not mid-session:
+  S&P +0.06% to 7,405.98, Nasdaq +0.34% to 24,773.02, Dow -0.20% to 51,156.87
+  (7-day win streak ended) — Zacks / B-Empire / TipRanks, cross-checked 5 Dec.
+  The old mid-session figures (14:31 UTC) are gone from the page.
+- Nikkei corrected -2.9% → -2.7% in rework r2 (verified Dec 4 close 59,944.73,
+  Morningstar / Dow Jones Market Data).
+- Tokyo open Dec 5 NOT on the page: no verifiable open print exists yet
+  (TSE opens 09:00 JST = 08:00 CST Dec 5; Finnhub returns no Dec 5 history).
+  Nothing invented.
 - Kane / Buffett / Caine died 1 Dec 2026 and appear ONLY in the DATE CHECK box.

@@ -124,7 +124,7 @@ def scene_letter(draw, x, y, w, h):
     for i in range(4):
         yy = y + 20 + i * 10
         draw.line([x + 164, yy, x + w - 26, yy], fill=(120, 120, 120), width=2)
-    draw.text((x + 164, y + h - 24), "7 STEPS", font=font(F_SANS_B, 13), fill=RED)
+    draw.text((x + 164, y + h - 26), "7 STEPS", font=font(F_SANS_B, 15), fill=RED)
 
 
 def scene_chip(draw, x, y, w, h):
@@ -198,11 +198,15 @@ def draw_hero(draw):
     hero = next(s for s in STORIES if s["slot"] == "hero")
     draw.rectangle([14, 84, W - 14, 156], fill=NAVY)
     draw.rectangle([14, 84, W - 14, 88], fill=GOLD)
-    draw.text((26, 94), hero["headline"], font=font(F_SANS_B, 34), fill=(255, 255, 255))
-    draw.text((26, 132), "Nov jobs miss by ~96,000  •  Jobless 4.0%  •  Wages +0.2% to $38.10  •  "
-              "Revisions -78K  •  13:30 UTC  •  Last report before the Dec 8-9 Fed meeting",
-              font=font(F_SANS, 13), fill=(220, 225, 235))
+    # Line 1: outcome-first headline, 30pt bold — no "~", no small print.
+    draw.text((26, 90), hero["headline"], font=font(F_SANS_B, 30), fill=(255, 255, 255))
+    # Line 2: the print's date/time + key figures + market reaction, 16pt bold.
+    draw.text((26, 128), hero["subline"], font=font(F_SANS_B, 16), fill=(255, 220, 120))
     label_chip(draw, W - 118, 98, hero["label"])
+    # Pictorial cue: big red down-arrow at the right of the figures line
+    # (subline measured 904px, ends x=930; arrow x 940-990 is clear).
+    draw.polygon([(955, 124), (975, 124), (975, 136), (990, 136),
+                  (965, 152), (940, 136), (955, 136)], fill=(220, 60, 60))
 
 
 def draw_panels(draw):
@@ -450,9 +454,9 @@ def draw_footer(draw):
               font=font(F_SANS, 10), fill=GREY)
     draw.text((14, y0 + 15),
               "Sources: BLS, Statistics Canada, Eurostat, INSEE, RBI, UoM, Reuters, WSJ, ADP, S&P Global. "
-              "All events 4 Dec 2026. UoM sentiment 55.7 (15:00 UTC); US moves mid-session, not the close.",
+              "All events 4 Dec 2026. US close: S&P +0.06%, Nasdaq +0.34%, Dow -0.20%.",
               font=font(F_SANS, 10), fill=GREY)
-    draw.text((14, y0 + 28), "THE WORLD TODAY — 4 DECEMBER 2026",
+    draw.text((14, y0 + 28), "THE WORLD TODAY — 4 DECEMBER 2026  •  LAST JOBS REPORT BEFORE THE DEC 8-9 FED MEETING",
               font=font(F_SANS_B, 10), fill=INK)
 
 

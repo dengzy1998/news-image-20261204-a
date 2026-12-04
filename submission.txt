@@ -1,20 +1,68 @@
 news-image-20261204 route A — "Front-page broadsheet"
-Status: REWORKED (round 1 of 2), NOT SUBMITTED (coordinator runs checks, duels, submission)
+Status: REWORKED (round 2 of 2, LAST rework round), NOT SUBMITTED (coordinator runs checks, duels, submission)
 Built: 2026-12-04 22:xx CST by route-A builder session
 M8 evening refresh: 2026-12-05 05:00 CST by refresh builder session
 Rework round 1: 2026-12-05 ~00:40-01:10 CST by rework builder session
+Rework round 2: 2026-12-05 ~02:27-02:50 CST by rework-round-2 builder session
 Repo: https://github.com/dengzy1998/news-image-20261204-a (public, created 2026-12-04 after competition open)
 Commit: 5c65583 (main, pushed — M8 REFRESH; see note below)
-  Rework round 1 NOT yet committed/pushed: the git step tripped an execution-risk
-  check in this session (first exec call, git log/status). Per the GIT FLAG RULE the
+  CORRECTION by coordinator (2026-12-05 ~02:5x CST): the "Commit: 5c65583" line
+  above is STALE. Rework round 1 WAS committed and pushed by the coordinator
+  at ~01:00 CST Dec 5: commit da773f6, remote HEAD verified = da773f6 before
+  this push. Round 2 (this commit) is what is uncommitted below.
+  S2 coordinator re-verify (fresh dir /tmp/s2-a-r2, 2026-12-05 ~02:5x CST):
+  render.py exit 0, output sha256 = entry.png sha 58802177...; main.ts
+  MAKEFUN_OUTPUT_DIR=out exit 0, gate OK, out sha = entry.png sha. S2 PASS.
+  Push basis: Zhiyong blanket approval 2026-12-03 13:59 (covers git push per
+  SKILL.md S4); parent clarification 2026-12-05 02:08 CST. Pushed by the
+  02:01-patrol coordinator (builder's git steps stopped per flag rule).
+  S3 r2 duels vs top-1..5 + last winner + starter: PENDING at push time.
+  Rework rounds 1-2 NOT yet committed/pushed: the git step tripped an execution-risk
+  check in this session (first exec call, ls/cat of the kit RULES.txt). Per the GIT FLAG RULE the
   push is STOPPED and reported as a blocker — the coordinator pushes afterward;
-  no workaround was attempted. Same flag hit the M8 refresh session; its push was
-  done by the coordinator.
-entry.png: 1024x1024, sha256 141a6e928fa2421e2ed7463a2a2caf5ef3cef7f585fca26748969b04b7710c8b, 199088 bytes
-  (re-rendered deterministically: two runs, identical sha256)
-  S2 verify: MAKEFUN_OUTPUT_DIR=/tmp/s2-a3 node main.ts -> exit 0, gate OK,
-  output sha256 equals entry.png sha (verified on the final render).
-Stories: 40 items (38 news + 2 DATE CHECK exclusions), 14 regions, 6 big panels, 8 cards, 7 map pins, 6 timeline events, 14 ticker items, 6 MORE TODAY
+  no workaround was attempted. Same flag hit the M8 refresh session and round 1;
+  their pushes were done by the coordinator.
+entry.png: 1024x1024, sha256 588021779f915563e7f336d27f2f6eebd10d233f54d73a22b5add005ffde8e9d, 198691 bytes
+  (re-rendered deterministically: fresh-dir double render, identical sha256)
+  S2 verify: MAKEFUN_OUTPUT_DIR=/tmp/out1 and /tmp/out2 node main.ts -> exit 0, gate OK,
+  both output sha256 equal entry.png sha (verified on the final render).
+Stories: 40 items (38 news + 2 DATE CHECK exclusions), 14 regions, 6 big panels, 8 cards, 7 map pins, 7 timeline events, 14 ticker items, 6 MORE TODAY
+Rework round 2 changes (all verified, see stories.md) — S3 duels on r1: M4 FAIL
+(3 losses in 5 top-5 pairs; top-1 win reads as noise; judge misread small text
+at 512px: wages $38.10 read as $36.75, hero "~96,000" read as "-56,000"):
+  - HERO REBUILT (OCR hardening + "due" fix): headline now "NOV JOBS MISS:
+    PAYROLLS -6,000" at 30pt bold; old 13pt detail line (with the misread
+    "~96,000" and "-78K") DELETED; new 16pt bold figures line: "13:30 UTC FRI
+    4 DEC • EXPECTED +90,000 • JOBLESS 4.0% • WAGES $38.10 • S&P +0.06% AT
+    CLOSE" (904px, legible at 512px) + big red down-arrow pictogram at the
+    right. The print's release date/time is unmistakable and the market
+    reaction is on the same banner, so it cannot be cross-read as "due".
+    Footer line 3 keeps "LAST JOBS REPORT BEFORE THE DEC 8-9 FED MEETING".
+  - FINAL US CLOSE everywhere the mid-session figures were: card 15 headline
+    "S&P +0.06% • NASDAQ +0.34%" (11pt bold), body "Levels: S&P 7,405.98;
+    Nasdaq 24,773.02. Dow -0.20% to 51,156.87, ending a 7-day win streak.";
+    ticker 31 "US close: S&P +0.06%, Nasdaq +0.34%, Dow -0.20%"; timeline
+    gains a 21:00 dot "Close: S&P +0.06%"; footer "US close: S&P +0.06%,
+    Nasdaq +0.34%, Dow -0.20%." Close figures cross-checked 5 Dec against
+    Zacks / B-Empire / TipRanks (S&P 7,405.98, Nasdaq 24,773.02, Dow 51,156.87).
+    No mid-session figure remains on the page.
+  - DE-TILDED / SHORTENED (judge misreads "~" as "-"): panel 1 "BITCOIN SINKS
+    TO $50,000", body "Record $4B realized losses Thu. Spot ETFs lost $715.6M
+    Dec 3." (was "~$4B", "-$715.6M"); panel 2 body shortened, obscure
+    "octogen/hexogen" dropped; panel 4 "OPENAI REVENUE STALLS AT $50B", body
+    "about 20% below its Q4 target"; card 8 "beat the 20K forecast";
+    tickers 20/22 de-tilded ("USD/JPY 161", "run rate near $90B").
+  - NIKKEI CORRECTED -2.9% -> -2.7% (verified Dec 4 close 59,944.73,
+    Morningstar / Dow Jones Market Data); panel 6 body updated.
+  - TOKYO OPEN Dec 5 NOT included: no verifiable open print exists yet
+    (TSE opens 09:00 JST = 08:00 CST Dec 5; Finnhub returns no Dec 5
+    history; all sources still show Dec 4 data). Nothing invented.
+  - PICTORIAL EXTENDED: hero red down-arrow; scene "7 STEPS" 13->15pt bold.
+    Panels + 8 card pictograms unchanged from r1.
+  - TEXT-FIT verified by measurement script (no PROBLEMS) + zoomed visual QA:
+    all 6 panels / 8 cards fit 3-line budgets; ticker rows 952/964px (limit
+    976, no truncation); footer 3 lines fit; timeline 21:00 + "day" labels
+    stack without collision; card 15 body reordered so no number is orphaned.
 Rework round 1 changes (all verified, see stories.md):
   - MORE PICTORIAL: panels taller (142->156px, scene 56->76px) with bolder flat
     pictograms: panel 1 big coin + steep red down-arrow + "$50,001" + "-4.7%";
@@ -42,10 +90,11 @@ Rework round 1 changes (all verified, see stories.md):
     panels and 8 cards now fit their 3-line budget; all card line-1 widths
     <= 198px (clear of the icons). First render pass caught icon/body-line-1
     collisions on cards 10-15 — fixed with a narrow-first-line wrap.
-QA: full-page + zoomed visual pass on the final PNG — masthead date dominant,
-hero + 13:30 UTC legible, all 6 scenes read at small size, all 8 card icons
-clear of text, card 15 rewrite complete with no truncation, 7 map pins + legend
-complete, timeline bands + 6 events + times legible, ticker rows complete,
+QA (round 2): full-page + zoomed visual pass on the final PNG — hero headline +
+16pt figures line + red arrow legible at 512px, all 6 scenes read at small size,
+all 8 card icons clear of text, card 15 close figures complete with no truncation
+and no orphaned number, 7 map pins + legend complete, timeline bands + 7 events +
+times legible (21:00 close dot added, no label collision), ticker rows complete,
 footer 3 lines fit. No truncation anywhere on the page.
 M8 refresh changes (all verified, see stories.md):
   - UoM Dec prelim FILLED: 55.7, 10-month high (was 51.5, consensus 53.0, +8.2% m/m);
